@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Profile</title>
+</head>
+<body>
+
+<h1>Welcome {{ username }}</h1>
+
+<form action="/update-profile" method="post">
+
+    <label>Username:</label>
+    <input
+        type="text"
+        name="username"
+        value="{{ username }}"
+    >
+
+    <br><br>
+
+    <label>Email:</label>
+    <input
+        type="email"
+        name="email"
+        value="{{ email }}"
+    >
+
+    <br><br>
+
+    <button type="submit">
+        Update Profile
+    </button>
+
+</form>
+
+<br>
+
+<a href="/logout">Logout</a>
+
+</body>
+</html>
